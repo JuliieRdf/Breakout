@@ -1,0 +1,130 @@
+body {
+  background-color: #130000;
+}
+
+@font-face {
+  font-family: 'Bungee Hairline';
+  src: url('/font/BungeeHairline-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Darker Grotesque';
+  src: url('/font/DarkerGrotesque-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.neon {
+  color: #fff;
+  text-shadow: 0 0 7px #fff,
+    0 0 10px #fff,
+    0 0 42px rgba(255, 129, 129, 1),
+    0 0 77px rgba(255, 129, 129, 1),
+    0 0 100px rgba(255, 129, 129, 1);
+
+  -webkit-text-stroke: 1px rgb(255, 255, 255);
+  -webkit-text-fill-color: white;
+
+
+}
+
+.blackTxt {
+  color: black;
+}
+
+p {
+  font-family: 'Darker Grotesque' !important;
+  color: rgb(255, 255, 255);
+  font-size: 22px;
+
+
+}
+
+h1 {
+
+  font-family: 'Bungee Hairline' !important;
+  color: rgb(255, 255, 255);
+  font-size: 150px;
+
+}
+
+h3 {
+
+  font-family: 'Bungee Hairline' !important;
+  color: rgb(255, 255, 255);
+  font-size: 37px;
+}
+
+h2 {
+
+  font-family: 'Bungee Hairline' !important;
+  color: rgb(255, 255, 255);
+  font-size: 40px;
+}
+
+#imgBackgound {
+  position: absolute;
+  z-index: -1;
+}
+
+.space {
+  margin-top: 10vw;
+}
+
+.bigSpace {
+  margin-top: 30vw;
+}
+
+.smallSpace {
+  margin-top: 5vw;
+}
+
+#flexl1 {
+  display: flex;
+}
+
+#flexl2 {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.card {
+  background-color: #130000;
+}
+
+@media(max-width:1024px) {
+
+  p {
+    font-family: 'Darker Grotesque' !important;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+
+
+  }
+
+  h1 {
+
+    font-family: 'Bungee Hairline' !important;
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+
+  }
+
+  h3 {
+
+    font-family: 'Bungee Hairline' !important;
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+  }
+
+  h2 {
+
+    font-family: 'Bungee Hairline' !important;
+    color: rgb(255, 255, 255);
+    font-size: 27px;
+  }
+
+}
+
